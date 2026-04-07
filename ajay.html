@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        .container {
+            width: 600px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        img {
+            display: block;
+            margin: auto;
+            width: 100px;
+        }
+        form {
+            margin-top: 20px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+        .buttons {
+            text-align: center;
+        }
+        .buttons input {
+            width: 120px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Image / Logo -->
+    <img src="https://via.placeholder.com/100" alt="College Logo">
+
+    <h1>Student Registration Form</h1>
+
+    <!-- Instructions using list -->
+    <h3>Instructions:</h3>
+    <ul>
+        <li>Fill all the required fields.</li>
+        <li>Provide valid email and phone number.</li>
+        <li>Select your course carefully.</li>
+    </ul>
+
+    <!-- Form Starts -->
+    <form>
+
+        <!-- Personal Details -->
+        <h3>Personal Details</h3>
+
+        <label>Full Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone">
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+
+        <br><br>
+
+        <!-- Course Selection -->
+        <h3>Course Details</h3>
+
+        <label>Select Course:</label>
+        <select name="course">
+            <option value="">--Select--</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Tech</option>
+            <option>MCA</option>
+        </select>
+
+        <!-- Skills -->
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skills" value="html"> HTML
+        <input type="checkbox" name="skills" value="css"> CSS
+        <input type="checkbox" name="skills" value="js"> JavaScript
+
+        <br><br>
+
+        <!-- Address -->
+        <label>Address:</label>
+        <textarea rows="4"></textarea>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </div>
+
+    </form>
+
+</div>
+
+</body>
+</html>
